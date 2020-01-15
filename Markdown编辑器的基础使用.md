@@ -1,6 +1,6 @@
 ### 标题设置
 
-- 在开头使用<font color=#DC143C size=4>`#` </font>来标记标题，有几个<font color=#DC143C size=4>`#`</font>就表示是第几级标题，级数越高字体越小
+- 在开头使用 <font color=#DC143C size=4>`#` </font> 来标记标题，有几个<font color=#DC143C size=4>`#`</font>就表示是第几级标题，级数越高字体越小
 
 ### 字体设置
 
